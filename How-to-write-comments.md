@@ -4,7 +4,7 @@ Sabaki supports a subset of *Markdown* in the comments. If you're not familiar w
 
 To make a simple line break in Markdown, you have to end the line with two spaces normally, but this is not required in Sabaki.
 
-Code blocks and inline code doesn't work in Sabaki. Images will simply be converted into links. HTML input is also not allowed.
+Code blocks and inline code doesn't work in Sabaki. Images will be simply converted into links. HTML input is not allowed.
 
 ## Auto linking
 
