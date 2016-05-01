@@ -8,6 +8,6 @@ Code blocks and inline code doesn't work in Sabaki. Images will be simply conver
 
 ## Auto linking
 
-Sabaki will automatically create clickable links for URLs and email addresses. There's no need to write angle brackets, more precisely, angle brackets won't work. 
+Sabaki will automatically create clickable links for URLs and email addresses. There's no need to write angle brackets; more precisely, angle brackets don't work. 
 
 Board coordinates can also be detected automatically. Hovering over them will show the position on the board.
