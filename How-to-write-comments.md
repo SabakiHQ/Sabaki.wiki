@@ -15,5 +15,7 @@ Board coordinates can also be detected automatically. Hovering over them will sh
 As of v0.12.3 you can link to specific moves in the main variation by move number. Just write `#` followed by the move number and Sabaki will automatically create a link, e.g:
 
 ~~~
-> Soon after Shuusaku released his last move #127, although Gennan seems calm, however his ears suddenly got red. This is a natural response from the human body when one is in panic, Black must have played an outstanding move.
+> Soon after Shuusaku released his last move #127, although Gennan seems calm, 
+> however his ears suddenly got red. This is a natural response from the human 
+> body when one is in panic, Black must have played an outstanding move.
 ~~~
