@@ -12,7 +12,7 @@ Sabaki will automatically create clickable links for URLs and email addresses. T
 
 Board coordinates can also be detected automatically. Hovering over them will show the position on the board.
 
-As of v0.12.3 you can link to specific moves in the main variation by move number. Just write `#` followed by the move number and Sabaki will automatically create a link, e.g:
+As of Sabaki v0.12.3 you can link to specific moves in the main variation by move number. Just write `#` followed by the move number and Sabaki will automatically create a link, e.g:
 
 ~~~
 > Soon after Shuusaku released his last move #127, although Gennan seems calm, 
