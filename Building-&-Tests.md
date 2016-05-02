@@ -1,3 +1,5 @@
+## Building
+
 Building Sabaki requires [Node.js](https://nodejs.org/en/download/) and npm. First, clone Sabaki:
 
 ~~~
@@ -19,6 +21,8 @@ You can build Sabaki by using one of the three build instructions depending on t
 * `npm run build:osx`
 
 The binaries will be in `Sabaki/bin/`.
+
+## Tests
 
 To run the (currently very limited) tests, you have to install `electron-prebuilt` and `electron-mocha` globally using npm:
 
