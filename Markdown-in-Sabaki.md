@@ -1,8 +1,8 @@
 Sabaki supports a subset of *Markdown* in the comments. If you're not familiar with Markdown, I suggest you read the [original syntax documentation](http://daringfireball.net/projects/markdown/syntax) by John Gruber. Markdown is very straight-forward and simple to learn.
 
-## Markdown in Sabaki
+## Changes
 
-To make a simple line break in Markdown, you'd have to end the line with two spaces normally, but this is not required in Sabaki.
+To make a simple line break in Markdown, normally you'd have to end the line with two spaces, but this is not required in Sabaki.
 
 Code blocks and inline code doesn't work in Sabaki. Images will be simply converted into links. HTML input is not allowed.
 
