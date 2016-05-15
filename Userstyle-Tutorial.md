@@ -12,7 +12,7 @@ First, determine where Sabaki saves its settings:
 * `$XDG_CONFIG_HOME/Sabaki` or `~/.config/Sabaki` on Linux
 * `~/Library/Application Support/Sabaki` on OS X
 
-Inside the folder there's a file named `styles.css`. Any CSS statement inside this file will be loaded when Sabaki starts up.
+Inside the folder there's a file named `styles.css`. Any CSS statement inside this file will be loaded when Sabaki starts up. It can be helpful to [open the developer tools](./Debugging) to look at the DOM.
 
 ## Change stone images
 
