@@ -2,7 +2,7 @@
 
 ## Existing userstyles
 
-* [Photorealistic Theme](https://github.com/yishn/sabaki_photorealistic_theme)
+* [Photorealistic Theme](https://github.com/yishn/sabaki-photorealistic-theme)
 * [Subdued Theme](https://github.com/fohristiwhirl/sabaki_subdued_theme)
 
 Feel free to add yours to the list!
