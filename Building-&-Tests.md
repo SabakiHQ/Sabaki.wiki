@@ -7,10 +7,9 @@ $ git clone https://github.com/yishn/Sabaki
 $ cd Sabaki
 ~~~
 
-Install `electron-packager` globally and the dependencies of Sabaki using npm:
+Install the dependencies of Sabaki using npm:
 
 ~~~
-$ npm install electron-packager -g
 $ npm install
 ~~~
 
