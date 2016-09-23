@@ -24,9 +24,8 @@ The binaries will be in `Sabaki/bin/`.
 
 ## Tests
 
-To run the (currently very limited) unit tests, you have to install `mocha` globally using npm:
+To run the (currently very limited) unit tests, use:
 
 ~~~
-$ npm install mocha -g
 $ npm test
 ~~~
