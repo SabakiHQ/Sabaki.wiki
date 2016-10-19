@@ -21,7 +21,7 @@ You can build Sabaki by using one of the three build instructions depending on t
 * `$ npm run build:linux` for Linux
 * `$ npm run build:osx` for macOS
 
-The binaries will be in `Sabaki/bin/`.
+The binaries will be created in `Sabaki/bin/`.
 
 ### Web version
 
