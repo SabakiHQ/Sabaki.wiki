@@ -5,6 +5,7 @@
 * [Photorealistic Theme](https://github.com/yishn/sabaki-photorealistic-theme)
 * [Subdued Theme](https://github.com/fohristiwhirl/sabaki_subdued_theme)
 * [Slate and Shell Theme](https://github.com/CamWagner/slateandshell)
+* [Walnut Theme](https://github.com/ParmuzinAlexander/sabaki-walnut-theme)
 
 Feel free to add yours to the list!
 
