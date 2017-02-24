@@ -6,6 +6,7 @@
 * [Subdued Theme](https://github.com/fohristiwhirl/sabaki_subdued_theme)
 * [Slate and Shell Theme](https://github.com/CamWagner/slateandshell)
 * [Walnut Theme](https://github.com/ParmuzinAlexander/sabaki-walnut-theme)
+* [Shell Stone](https://github.com/ParmuzinAlexander/shell-stone)
 
 Feel free to add yours to the list!
 
