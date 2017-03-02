@@ -40,8 +40,8 @@ $ npm install
 
 To build Sabaki, use one of the following build instructions:
 
-* `$ npm run build:dev` uses [browserify](https://github.com/substack/node-browserify/) to create a human readable build
-* `$ npm run build:web` creates a minified version
+* `$ npm run dist:dev` uses [browserify](https://github.com/substack/node-browserify/) to create a human readable build
+* `$ npm run dist:web` creates a minified version
 
 This creates a `build.js` file in the `Sabaki/browser` directory. To run Sabaki, simply open `Sabaki/browser/index.html` in a modern web browser, preferably Chrome.
 
