@@ -21,11 +21,12 @@ You can build Sabaki by using:
 $ npm run pack
 ~~~
 
-To create installers/archives you can use one of the three instructions depending on the target OS:
+To create installers/archives you can use one of the following instructions depending on the target OS:
 
-* `$ npm run dist:win` for Windows
-* `$ npm run dist:linux` for Linux
-* `$ npm run dist:macos` for macOS
+* `$ npm run dist:win32` for Windows 32-bit
+* `$ npm run dist:win64` for Windows 64-bit
+* `$ npm run dist:linux` for Linux 32-bit and 64-bit
+* `$ npm run dist:macos` for macOS 64-bit
 
 The binaries will be created in `Sabaki/dist/`.
 
