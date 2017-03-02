@@ -21,7 +21,7 @@ You can build Sabaki by using:
 $ npm run pack
 ~~~
 
-To create installers you can use one of the three instructions depending on the target OS:
+To create installers/archives you can use one of the three instructions depending on the target OS:
 
 * `$ npm run dist:win` for Windows
 * `$ npm run dist:linux` for Linux
