@@ -18,16 +18,16 @@ $ npm install
 You can build Sabaki by using:
 
 ~~~
-$ npm run build:<platform>
+$ npm run pack
 ~~~
 
-where `<platform>` is
+To create installers you can use one of the three instructions depending on the target OS:
 
-* `win` for Windows
-* `linux` for Linux
-* `macos` for macOS
+* `$ npm run dist:win` for Windows
+* `$ npm run dist:linux` for Linux
+* `$ npm run dist:macos` for macOS
 
-The binaries will be created in `Sabaki/bin/`.
+The binaries will be created in `Sabaki/dist/`.
 
 ### Web version
 
