@@ -8,6 +8,6 @@ You can add Go engines to Sabaki to play offline against an AI opponent. Sabaki 
 
   Arguments: None
 
-* [**Leela**](https://www.sjeng.org/leela.html): For Windows only. Download the *engine only (commandline/GTP engine)* version.
+* [**Leela**](https://www.sjeng.org/leela.html): Download the *engine only (commandline/GTP engine)* version.
 
   Arguments: `--gtp`
