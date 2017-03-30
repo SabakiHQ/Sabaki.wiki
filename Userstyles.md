@@ -8,6 +8,8 @@
 * [Walnut Theme](https://github.com/ParmuzinAlexander/sabaki-walnut-theme)
 * [Flat Theme](https://github.com/ParmuzinAlexander/sabaki-flat-theme)
 * [Shell Stone](https://github.com/ParmuzinAlexander/shell-stone)
+* [One Color Mode](https://github.com/ParmuzinAlexander/sabaki-one-color)
+* [Blind Mode](https://github.com/ParmuzinAlexander/sabaki-blind)
 
 Feel free to add yours to the list!
 
