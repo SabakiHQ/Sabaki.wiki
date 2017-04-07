@@ -6,7 +6,7 @@ Sabaki is a desktop application built with web technologies, HTML, CSS and JavaS
 2. First, determine where Sabaki saves its settings:
     * `%APPDATA%\Sabaki` on Windows
     * `$XDG_CONFIG_HOME/Sabaki` or `~/.config/Sabaki` on Linux
-    * `~/Library/Application Support/Sabaki` on OS X
+    * `~/Library/Application Support/Sabaki` on macOS
 3. Open `settings.json` and search for the key `debug.dev_tools`.
 4. Set the value to `true` and save `settings.json`.
 5. Run Sabaki and start debugging!
