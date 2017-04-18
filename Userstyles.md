@@ -10,7 +10,7 @@
 * [Shell Stone](https://github.com/ParmuzinAlexander/sabaki-shell-stone)
 * [One Color Mode](https://github.com/ParmuzinAlexander/sabaki-one-color)
 * [Blind Mode](https://github.com/ParmuzinAlexander/sabaki-blind)
-* [Bamboo theme](https://github.com/Thegoban/Bamboo-Dojo)
+* [Bamboo-Dojo](https://github.com/Thegoban/Bamboo-Dojo)
 
 Feel free to add yours to the list!
 
