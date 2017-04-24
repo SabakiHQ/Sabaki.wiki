@@ -41,14 +41,14 @@ $ npm install
 
 To build Sabaki, use one of the following build instructions:
 
-* `$ npm run dist:dev` uses [browserify](https://github.com/substack/node-browserify/) to create a human readable build
-* `$ npm run dist:web` creates a minified version
+* `$ npm run watch` creates a human-readable build and watches code for changes
+* `$ npm run build` creates a minified version
 
-This creates a `build.js` file in the `Sabaki/browser` directory. To run Sabaki, simply open `Sabaki/browser/index.html` in a modern web browser, preferably Chrome.
+This creates a `bundle.js` file. To run Sabaki, simply open `Sabaki/index.html` in a modern web browser, preferably Chrome.
 
 ## Tests
 
-To run the (currently very limited) unit tests, use:
+Make sure you have the master branch checked out since there are no test in the web branch. To run the (currently very limited) unit tests, use:
 
 ~~~
 $ npm test
